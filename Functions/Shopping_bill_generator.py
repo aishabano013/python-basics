@@ -15,7 +15,7 @@ def calculate_discount(total):
 
 def print_bill(prices, total, discount, final_amount):
 
-    print("\n------ SHOPPING BILL ------")
+    print("------ SHOPPING BILL ------")
 
     for i, price in enumerate(prices, start=1):
         print(f"Item {i}: ₹{price}")
