@@ -32,7 +32,7 @@ def calculate_grade(average):
 
 
 def display_result(total, average, grade):
-    print("\n------ RESULT ------")
+    print("------ RESULT ------")
     print("Total Marks :", total)
     print("Average     :", average)
     print("Grade       :", grade)
