@@ -23,8 +23,8 @@ def withdraw(amount):
 
 
 def account_details():
-    account_holder = "Rahul Sharma"      # Local variable
-    account_number = 123456789           # Local variable
+    account_holder = input("Enter Account Holder Name: ")   # Local variable
+    account_number = input("Enter Account Number: ")         # Local variable
 
     print("\n------ Account Details ------")
     print("Bank Name      :", bank_name)
@@ -37,10 +37,13 @@ def account_details():
 
 account_details()
 
-deposit(2000)
+deposit_amount = int(input("\nEnter amount to deposit: "))
+deposit(deposit_amount)
 
-withdraw(3500)
+withdraw_amount1 = int(input("\nEnter amount to withdraw: "))
+withdraw(withdraw_amount1)
 
-withdraw(12000)
+withdraw_amount2 = int(input("\nEnter another amount to withdraw: "))
+withdraw(withdraw_amount2)
 
 print("\nFinal Balance :", balance)
