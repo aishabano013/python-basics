@@ -16,12 +16,19 @@ def student_report(name, marks=0, grade="Not Assigned", attendance=100):
         print("Result     : Fail")
 
 
-# Different function calls
+# Taking input from the user
+name = input("Enter student name: ")
+marks = int(input("Enter marks: "))
 
-student_report("Rahul", 95, "A+", 98)
+grade = input("Enter grade (Press Enter for default): ")
+if grade == "":
+    grade = "Not Assigned"
 
-student_report("Priya", 80)
+attendance = input("Enter attendance (Press Enter for default 100): ")
+if attendance == "":
+    attendance = 100
+else:
+    attendance = int(attendance)
 
-student_report("Aman", 45, "C")
-
-student_report("Neha")
+# Function call
+student_report(name, marks, grade, attendance)
