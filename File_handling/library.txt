@@ -1,0 +1,3 @@
+Harry Potter,J.K.rolling,001,Available
+Romeo & Juliet,William Shakespears,002,Available
+White Nights,Fyodor Dostoevsky,003,issued
