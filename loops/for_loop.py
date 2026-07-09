@@ -12,6 +12,7 @@ while count <= 5:
     count += 1
     
 #multiplication_table
+print("for multiplication table")
 
 num = int(input())
 
@@ -19,6 +20,7 @@ for i in range(1, 11):
     print(num, "x", i, "=", num * i)
 
 #factorial
+print("for factorial")
 
 num = int(input("enter the number:"))
 
